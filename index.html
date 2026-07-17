@@ -64,10 +64,12 @@
     <main>
       <!-- Hero section -->
       <section class="hero-section">
-        <h1 class="hero-title">Effective Solutions for Your Business</h1>
-        <button type="button" class="primary-button hero-button">
-          Order Service
-        </button>
+        <div class="container">
+          <h1 class="hero-title">Effective Solutions for Your Business</h1>
+          <button type="button" class="primary-button hero-button">
+            Order Service
+          </button>
+        </div>
       </section>
 
       <!-- Advantages section -->
@@ -76,28 +78,28 @@
           <h2 class="visually-hidden">Advantages</h2>
           <ul class="advantages-list">
             <li class="advantages-item">
-              <h3 class="advantages-title sub-subtitle">Strategy</h3>
+              <h3 class="sub-subtitle">Strategy</h3>
               <p class="advantages-text">
                 Our goal is to identify the business problem to walk away with
                 the perfect and creative solution.
               </p>
             </li>
             <li class="advantages-item">
-              <h3 class="advantages-title sub-subtitle">Punctuality</h3>
+              <h3 class="sub-subtitle">Punctuality</h3>
               <p class="advantages-text">
                 Bring the key message to the brand's audience for the best price
                 within the shortest possible time.
               </p>
             </li>
             <li class="advantages-item">
-              <h3 class="advantages-title sub-subtitle">Diligence</h3>
+              <h3 class="sub-subtitle">Diligence</h3>
               <p class="advantages-text">
                 Research and confirm brands that present the strongest digital
                 growth opportunities and minimize risk.
               </p>
             </li>
             <li class="advantages-item">
-              <h3 class="advantages-title sub-subtitle">Technologies</h3>
+              <h3 class="sub-subtitle">Technologies</h3>
               <p class="advantages-text">
                 Design practice focused on digital experiences. We bring forth a
                 deep passion for problem-solving.
@@ -109,28 +111,28 @@
 
       <!-- What are we doing sections -->
       <section class="what-we-do-section">
-        <h2 class="what-we-do-title subtitle">What are we doing</h2>
         <div class="container">
+          <h2 class="what-we-do-title subtitle">What are we doing</h2>
           <ul class="what-we-do-list">
             <li>
               <img
                 src="images/todo/computer.jpg"
                 alt="Computer site"
-                width="360"
+                class="what-we-do-images"
               />
             </li>
             <li>
               <img
                 src="images/todo/mobile.jpg"
                 alt="Mobile Applications"
-                width="360"
+                class="what-we-do-images"
               />
             </li>
             <li>
               <img
                 src="images/todo/responsive.jpg"
                 alt="Responsive Applications"
-                width="360"
+                class="what-we-do-images"
               />
             </li>
           </ul>
@@ -139,56 +141,62 @@
 
       <!-- Team sections -->
       <section class="team-section">
-        <h2 class="subtitle">Our Team</h2>
-        <ul>
-          <li>
-            <img
-              src="images/team/product-designer.jpg"
-              alt="Mark Guerrero"
-              width="264"
-            />
-            <h3 class="sub-subtitle">Mark Guerrero</h3>
-            <p>Product Designer</p>
-          </li>
-          <li>
-            <img
-              src="images/team/frontend-developer.jpg"
-              alt="Tom Ford"
-              width="264"
-            />
-            <h3 class="sub-subtitle">Tom Ford</h3>
-            <p>Frontend Developer</p>
-          </li>
-          <li>
-            <img
-              src="images/team/marketing.jpg"
-              alt="Camila Garcia"
-              width="264"
-            />
-            <h3 class="sub-subtitle">Camila Garcia</h3>
-            <p>Marketing</p>
-          </li>
-          <li>
-            <img
-              src="images/team/ui-designer.jpg"
-              alt="Daniel Wilson"
-              width="264"
-            />
-            <h3 class="sub-subtitle">Daniel Wilson</h3>
-            <p>UI Designer</p>
-          </li>
-        </ul>
+        <div class="container">
+          <h2 class="team-title subtitle">Our Team</h2>
+          <ul class="team-list">
+            <li class="team-item">
+              <img
+                src="images/team/product-designer.jpg"
+                alt="Mark Guerrero"
+                class="team-images"
+              />
+              <h3 class="sub-subtitle">Mark Guerrero</h3>
+              <p>Product Designer</p>
+            </li>
+            <li class="team-item">
+              <img
+                src="images/team/frontend-developer.jpg"
+                alt="Tom Ford"
+                class="team-images"
+              />
+              <h3 class="sub-subtitle">Tom Ford</h3>
+              <p>Frontend Developer</p>
+            </li>
+            <li class="team-item">
+              <img
+                src="images/team/marketing.jpg"
+                alt="Camila Garcia"
+                class="team-images"
+              />
+              <h3 class="sub-subtitle">Camila Garcia</h3>
+              <p>Marketing</p>
+            </li>
+            <li class="team-item">
+              <img
+                src="images/team/ui-designer.jpg"
+                alt="Daniel Wilson"
+                class="team-images"
+              />
+              <h3 class="sub-subtitle">Daniel Wilson</h3>
+              <p>UI Designer</p>
+            </li>
+          </ul>
+        </div>
       </section>
     </main>
     <!-- Footer -->
     <footer class="footer">
-      <a href="./index.html" class="logo footer-logo"
-        ><span class="span-logo">Web</span>Studio</a
-      >
-      <p class="footer-text">
-        Increase the flow of customers and sales for your business with digital
-        marketing & growth solutions.
-      </p>
+      <div class="container">
+        <div class="footer-brand">
+          <a href="./index.html" class="logo footer-logo"
+            ><span class="span-logo">Web</span>Studio</a
+          >
+          <p class="footer-text">
+            Increase the flow of customers and sales for your business with
+            digital marketing & growth solutions.
+          </p>
+        </div>
+      </div>
     </footer>
   </body>
 </html>

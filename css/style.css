@@ -79,6 +79,7 @@ h6 {
 }
 
 .sub-subtitle {
+  padding-bottom: 8px;
   font-size: 20px;
   font-weight: 500;
 }
@@ -152,17 +153,16 @@ h6 {
   color: var(--primary-brand-color);
 }
 
-/* Hero */
+/* Hero section */
 
 .hero-section {
-  min-height: 600px;
-  padding-top: 188px;
+  padding: 188px 0;
 
   background-color: var(--dark-color);
 }
 
 .hero-title {
-  width: 550px;
+  width: 496px;
   margin: 0 auto;
   margin-bottom: 48px;
 
@@ -190,6 +190,8 @@ h6 {
   background-color: var(--pressed-state-color);
 }
 
+/* Advantages section */
+
 .advantages-section {
   padding: 120px 0;
 }
@@ -200,10 +202,7 @@ h6 {
 }
 
 .advantages-item {
-  min-width: 264px;
-}
-.advantages-title {
-  margin-bottom: 8px;
+  width: calc((100% - 72px) / 4);
 }
 
 .what-we-do-section {
@@ -220,25 +219,52 @@ h6 {
   justify-content: center;
 }
 
+.what-we-do-images {
+  width: 360px;
+}
+
+/* Team section */
+
 .team-section {
+  padding: 120px 0;
   background-color: var(--light-color);
 }
 
-.footer {
-  background-color: var(--dark-color);
+.team-title {
+  margin-bottom: 72px;
 }
 
-.footer-logo {
-  color: var(--light-color);
+.team-list {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  gap: 24px;
 }
 
-.footer-text {
-  color: var(--light-color);
+.team-item {
+  width: calc((100% - 72px) / 4);
 }
 
-/* Portfolio */
+.team-images {
+  width: 264px;
+  margin-bottom: 32px;
+}
+
+/* Portfolio section*/
+
+.filters-section {
+  padding-top: 96px;
+  padding-bottom: 81px;
+}
+
+.filters-item {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
 
 .filters-button {
+  width: 116px;
   color: var(--primary-brand-color);
   background-color: var(--light-color);
 }
@@ -251,4 +277,25 @@ h6 {
 
 .portfolio-text {
   color: var(--text-color);
+}
+
+/* Footer */
+
+.footer {
+  padding: 100px 0;
+  background-color: var(--dark-color);
+}
+
+.footer-brand {
+  width: 264px;
+}
+
+.footer-logo {
+  color: var(--light-color);
+  padding: 0;
+  margin-bottom: 16px;
+}
+
+.footer-text {
+  color: var(--light-color);
 }
