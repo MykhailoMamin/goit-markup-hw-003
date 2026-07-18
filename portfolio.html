@@ -10,11 +10,18 @@
       href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
     <!-- Header -->
-    <header>
+    <header class="header-portfolio">
       <div class="header-container container">
         <!-- Navigation -->
         <nav class="navigation">
@@ -24,7 +31,7 @@
           >
           <ul class="navigation-list">
             <li class="navigation-item">
-              <a href="#" class="navigation-link">Studio</a>
+              <a href="index.html" class="navigation-link">Studio</a>
             </li>
             <li class="navigation-item">
               <a href="portfolio.html" class="navigation-link">Portfolio</a>
@@ -52,13 +59,13 @@
         </address>
       </div>
     </header>
-
     <main>
+      <!-- Filters Section -->
       <section class="filters-section">
         <div class="container">
           <h2 class="visually-hidden">Filters</h2>
-          <ul class="filters-item">
-            <li class="filters-item">
+          <ul class="filters-list">
+            <li>
               <button type="button" class="primary-button filters-button">
                 All
               </button>
@@ -86,91 +93,121 @@
           </ul>
         </div>
       </section>
-      <section>
-        <h2>Portfolio</h2>
-        <ul>
-          <li>
-            <a href="#">
-              <img
-                src="images/portfolio/banking-app.jpg"
-                alt="Banking App Interface Concept"
-              />
-              <h3 class="sub-subtitle">Banking App Interface Concept</h3>
-              <p class="portfolio-text">App</p>
-            </a>
-          </li>
-          <li>
-            <a href="#">
-              <img
-                src="images/portfolio/cashless-payment.jpg"
-                alt="Cashless Payment"
-              />
-              <h3 class="sub-subtitle">Cashless Payment</h3>
-              <p class="portfolio-text">Marketing</p>
-            </a>
-          </li>
-          <li>
-            <a href="#">
-              <img
-                src="images/portfolio/meditation-app.jpg"
-                alt="Meditation App"
-              />
-              <h3 class="sub-subtitle">Meditation App</h3>
-              <p class="portfolio-text">App</p>
-            </a>
-          </li>
-          <li>
-            <a href="#">
-              <img src="images/portfolio/taxi-service.jpg" alt="Taxi Service" />
-              <h3 class="sub-subtitle">Taxi Service</h3>
-              <p class="portfolio-text">Marketing</p>
-            </a>
-          </li>
-          <li>
-            <a href="#">
-              <img
-                src="images/portfolio/screen-Illustrations.jpg"
-                alt="Screen Illustrations"
-              />
-              <h3 class="sub-subtitle">Screen Illustrations</h3>
-              <p class="portfolio-text">Design</p>
-            </a>
-          </li>
-          <li>
-            <a href="#">
-              <img
-                src="images/portfolio/online-courses.jpg"
-                alt="Online Courses"
-              />
-              <h3 class="sub-subtitle">Online Courses</h3>
-              <p class="portfolio-text">Marketing</p>
-            </a>
-          </li>
-          <li>
-            <a href="#">
-              <img
-                src="images/portfolio/instagram-stories-concept.jpg"
-                alt="Instagram Stories Concept"
-              />
-              <h3 class="sub-subtitle">Instagram Stories Concept</h3>
-              <p class="portfolio-text">Design</p>
-            </a>
-          </li>
-          <li>
-            <a href="#">
-              <img src="images/portfolio/organic-food.jpg" alt="Organic Food" />
-              <h3 class="sub-subtitle">Organic Food</h3>
-              <p class="portfolio-text">Web Site</p>
-            </a>
-          </li>
-          <li>
-            <a href="#">
-              <img src="images/portfolio/fresh-coffee.jpg" alt="Fresh Coffee" />
-              <h3 class="sub-subtitle">Fresh Coffee</h3>
-              <p class="portfolio-text">Web Site</p>
-            </a>
-          </li>
-        </ul>
+      <!-- Portfolio section -->
+      <section class="portfolio-section">
+        <div class="container">
+          <h2 class="visually-hidden">Portfolio</h2>
+          <ul class="portfolio-list">
+            <li class="portfolio-item">
+              <a href="#">
+                <img
+                  src="images/portfolio/banking-app.jpg"
+                  alt="Banking App Interface Concept"
+                />
+                <div class="portfolio-info">
+                  <h3 class="sub-subtitle">Banking App Interface Concept</h3>
+                  <p class="portfolio-text">App</p>
+                </div>
+              </a>
+            </li>
+            <li class="portfolio-item">
+              <a href="#">
+                <img
+                  src="images/portfolio/cashless-payment.jpg"
+                  alt="Cashless Payment"
+                />
+                <div class="portfolio-info">
+                  <h3 class="sub-subtitle">Cashless Payment</h3>
+                  <p class="portfolio-text">Marketing</p>
+                </div>
+              </a>
+            </li>
+            <li class="portfolio-item">
+              <a href="#">
+                <img
+                  src="images/portfolio/meditation-app.jpg"
+                  alt="Meditation App"
+                />
+                <div class="portfolio-info">
+                  <h3 class="sub-subtitle">Meditation App</h3>
+                  <p class="portfolio-text">App</p>
+                </div>
+              </a>
+            </li>
+            <li class="portfolio-item">
+              <a href="#">
+                <img
+                  src="images/portfolio/taxi-service.jpg"
+                  alt="Taxi Service"
+                />
+                <div class="portfolio-info">
+                  <h3 class="sub-subtitle">Taxi Service</h3>
+                  <p class="portfolio-text">Marketing</p>
+                </div>
+              </a>
+            </li>
+            <li class="portfolio-item">
+              <a href="#">
+                <img
+                  src="images/portfolio/screen-Illustrations.jpg"
+                  alt="Screen Illustrations"
+                />
+                <div class="portfolio-info">
+                  <h3 class="sub-subtitle">Screen Illustrations</h3>
+                  <p class="portfolio-text">Design</p>
+                </div>
+              </a>
+            </li>
+            <li class="portfolio-item">
+              <a href="#">
+                <img
+                  src="images/portfolio/online-courses.jpg"
+                  alt="Online Courses"
+                />
+                <div class="portfolio-info">
+                  <h3 class="sub-subtitle">Online Courses</h3>
+                  <p class="portfolio-text">Marketing</p>
+                </div>
+              </a>
+            </li>
+            <li class="portfolio-item">
+              <a href="#">
+                <img
+                  src="images/portfolio/instagram-stories-concept.jpg"
+                  alt="Instagram Stories Concept"
+                />
+                <div class="portfolio-info">
+                  <h3 class="sub-subtitle">Instagram Stories Concept</h3>
+                  <p class="portfolio-text">Design</p>
+                </div>
+              </a>
+            </li>
+            <li class="portfolio-item">
+              <a href="#">
+                <img
+                  src="images/portfolio/organic-food.jpg"
+                  alt="Organic Food"
+                />
+                <div class="portfolio-info">
+                  <h3 class="sub-subtitle">Organic Food</h3>
+                  <p class="portfolio-text">Web Site</p>
+                </div>
+              </a>
+            </li>
+            <li class="portfolio-item">
+              <a href="#">
+                <img
+                  src="images/portfolio/fresh-coffee.jpg"
+                  alt="Fresh Coffee"
+                />
+                <div class="portfolio-info">
+                  <h3 class="sub-subtitle">Fresh Coffee</h3>
+                  <p class="portfolio-text">Web Site</p>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
       </section>
     </main>
     <!-- Footer -->
